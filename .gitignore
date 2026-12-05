@@ -1,0 +1,17 @@
+# compiled engines (build with g++ as in the README)
+cpp/router
+cpp/groups
+
+# runtime data: never commit student records, secrets, logs or messages
+data/secret.key
+data/students.json
+data/*.jsonl
+data/review.json
+data/geo_local.json
+data/alerts.tsv
+
+# python
+__pycache__/
+*.pyc
+venv/
+.venv/
